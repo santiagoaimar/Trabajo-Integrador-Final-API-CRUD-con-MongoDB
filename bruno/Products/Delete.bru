@@ -1,0 +1,12 @@
+meta {
+  name: Delete Product
+  type: http
+}
+
+delete {
+  url: http://localhost:5000/products/{{id}}
+}
+
+headers {
+  Authorization: Bearer {{token}}
+}

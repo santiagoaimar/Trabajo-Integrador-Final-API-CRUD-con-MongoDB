@@ -1,0 +1,23 @@
+meta {
+  name: Create Product
+  type: http
+}
+
+post {
+  url: http://localhost:5000/products
+  body: json
+}
+
+headers {
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+    "name": "Mouse Gamer",
+    "price": 3500,
+    "category": "perifericos",
+    "stock": 10,
+    "active": true
+  }
+}

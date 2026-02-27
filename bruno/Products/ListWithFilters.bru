@@ -1,0 +1,12 @@
+meta {
+  name: List Products With Filters
+  type: http
+}
+
+get {
+  url: http://localhost:5000/products?q=mouse&minPrice=1000&maxPrice=9000&inStock=true&category=perifericos
+}
+
+headers {
+  Authorization: Bearer {{token}}
+}

@@ -1,0 +1,16 @@
+meta {
+  name: Register
+  type: http
+}
+
+post {
+  url: http://localhost:5000/auth/register
+  body: json
+}
+
+body:json {
+  {
+    "email": "saimar@test.com",
+    "password": "123456"
+  }
+}

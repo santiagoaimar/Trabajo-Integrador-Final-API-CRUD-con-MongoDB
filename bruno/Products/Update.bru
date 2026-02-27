@@ -1,0 +1,20 @@
+meta {
+  name: Update Product
+  type: http
+}
+
+put {
+  url: http://localhost:5000/products/{{id}}
+  body: json
+}
+
+headers {
+  Authorization: Bearer {{token}}
+}
+
+body:json {
+  {
+    "price": 4000,
+    "stock": 5
+  }
+}
